@@ -1,0 +1,18 @@
+deploying web apps using flask :
+
+post req : used for creating objects or data 
+* to create a user 
+
+get req : to read data from the server 
+
+put/patch req : to update the existing data or objects 
+
+delete req : to delete the existing data or objects 
+
+creating a web application :
+
+01 pip install flask 
+02 import the flask package 
+03 instantiate flask class
+04 create a web application
+05 run the application

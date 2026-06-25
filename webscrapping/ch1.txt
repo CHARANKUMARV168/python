@@ -1,0 +1,37 @@
+introduction to web scrapping :
+
+its the process of extracting information from websites or web pages it involves retrival of data from web sources . people use it for various applications such as :
+01 . data analysis 
+02 . mining
+03 . price comparison 
+04 . content aggregation 
+
+working of web scrapping :
+
+>> HTTP request :
+* web scrapper send a http request to a specific url [similar web browser to website]
+* the req is http get req which retrives the web pages content 
+
+>> web page retrival :
+* web server hosting the website responds to the req by returning the requested web page html
+* this content contains visible text and media elements and underlying html structure that defines the pages layout 
+
+>> html parsing :
+* breaking down the html structure into components such as tags , attributes , text content 
+* tools : beautifulsoup : it creates a structures representation of html content that can be easily navigated and manipulated 
+
+>> data extraction :
+* parsed content allows the user to identify and extract the specific data they need 
+* scrappers are used to loacte the data by searching for relevant html tags , attributes and patterns in html structure 
+
+>> data transformation :
+* removal of unwanted data , convert data formats or clean up messy data 
+* this ensures that data is ready for analysis or use cases 
+
+>> storage :
+* the scrapped data is stored in various formats such as databases, spreadsheets , json or csv file depending on specific projects requirements 
+
+>> automation :
+* automation tools allow recurring data extraction from multiple web pages or websites 
+* automated scrapping is usefull for collecting data from dynamic websites that update regularly 
+

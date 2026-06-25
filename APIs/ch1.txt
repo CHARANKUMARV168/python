@@ -1,0 +1,24 @@
+APIs : application programming interface :
+* thy allow developers to create new applications by leveraging existing functionality from other sytems 
+* api defines : 
+> how software components should interact
+> how does interaction facilitate communication b/w various products and services without requiring direct implementation 
+
+>> importance of api :
+* provide a way to access data and functionality from other systems, which can save time and resources.
+* api can be used to integrate application into the existing architceture of a server or application , allowing developers to communicate b/w various products and services w/o req direct implementation
+
+>> APIs applications, some of which are:
+
+Social media platforms: Social media platforms like Facebook, Twitter, and Instagram use APIs to allow developers to access their data and functionality. This allows developers to create applications that can interact with these platforms and provide additional functionality to users.
+
+E-commerce websites: E-commerce websites like Amazon and eBay use APIs to allow developers to access their product catalogs and other data. This allows developers to create applications that can interact with these platforms and provide additional functionality to users.
+
+Weather applications: Weather applications like AccuWeather and The Weather Channel use APIs to access weather data from various sources. This allows developers to create applications that can provide users with up-to-date weather information.
+
+Maps and navigation applications: Maps and navigation applications like Google Maps and Waze use APIs to access location data and other information. This allows developers to create applications that can provide users with directions, traffic updates, and other location-based information.
+
+Payment gateways: Payment gateways like PayPal and Stripe use APIs to allow developers to access their payment processing functionality. This allows developers to create applications that can process payments securely and efficiently.
+
+Messaging applications: Messaging applications like WhatsApp and Facebook Messenger use APIs to allow developers to access their messaging functionality. This allows developers to create applications that can interact with these platforms and provide additional functionality to users.
+

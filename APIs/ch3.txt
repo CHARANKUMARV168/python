@@ -1,0 +1,12 @@
+PyCoinGecko : real - world api : that enables you to interact with crypto data easily 
+
+why named PyCoinGecko : 
+>> python wrapper for CoinGecko API , which is a public rest api that provides :
+* crypto prices 
+* market data 
+* coins list 
+* historical data 
+
+Installation :
+pip install pycoingecko
+

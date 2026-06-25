@@ -1,0 +1,2 @@
+this is overwritten file during write modethis is a new appended line added during append mode
+ this is a new appended line added during append mode

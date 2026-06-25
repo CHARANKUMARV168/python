@@ -1,0 +1,18 @@
+web scraping : extracting information from web pages using python it can save time and automate data collection 
+
+01 required tools : it requires two essential modules :
+* Requests
+* beautifulsoup
+
+beautifulsoup : represents html content as tree like structure allowing easy navigation 
+>> visualizing html documnet as trees with tags as nodes 
+01 . tags have strings and other tags making them children tags 
+02 . tags within same parent tag are considered as siblings 
+* it allows navigating and extracting specific web parts 
+* it allows user to find elements based on their tags , attr, text 
+
+pandas for table extraction :
+* python provides a function called read_html which can automatically extract data from websites tables and present it in a format suitable for analysis 
+* eg : importing table from website to spreadsheets 
+
+beautifulsoup objects represents html as a set of tree like objects with methods used to parse the html 

@@ -1,0 +1,9 @@
+Bob is a development tool that turns your ideas into working code. Describe what you want to build, and Bob helps you write, debug, and ship it.
+What You Can Do with Bob:
+Generate working code from natural language descriptions
+Accelerate your development workflow with AI
+Debug and refine code through conversation
+Build applications faster without starting from scratch
+
+Python with Flask is a lightweight and flexible web application framework. It's known for its simplicity, minimalism, and ease of use. It is designed as a micro-framework providing a lightweight structure which facilitates developers in building a web application quickly and easily but not compromising on the efficiency and ability to scale up from small-scale projects to larger, more complex applications.
+

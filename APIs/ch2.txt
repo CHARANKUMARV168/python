@@ -1,0 +1,27 @@
+REST API : thy allow user to communicate through the internet with the adv of access to resources like storage , access more data , ai algorithms ..etc 
+>> RE : Represetational 
+>> S : State 
+>> T : Transfer 
+>>> rest api is the standard which defines the set of rules a api shd follow 
+* in rest api, we/our program is called client 
+               web service is reffered to as resource 
+* client finds the servivce via end point 
+* api communicates with the web service called by client through internet 
+* there are set of rules reagard :
+01 .communication 
+02 .input or request
+03 .output or response 
+* HTTP methods are a way of transmitting data over the internet 
+* we assist rest api wht to do by sending a request 
+* the request is commnuicated via http message which contains json file 
+* json file contains instruction regard operations the service to perform 
+* this operations is transmitted to web service via internet
+* web service performs the operation 
+* web service return a response via an HTTP message , where the information is returned back to client via json file 
+>> basic HTTP methods :
+| Method | Purpose     |
+| ------ | ----------- |
+| GET    | Read data   |
+| POST   | Create data |
+| PUT    | Update data |
+| DELETE | Remove data |

@@ -1,0 +1,30 @@
+application developement life cycle : eg ; hotel reservation app 
+
+01 requirement gathering 
+* user requirements :
+01 . view different rooms and prices 
+* bussines requirements 
+01 determining the right charge for the room  
+* technical requirements 
+01 application must run on phone and all browsers
+ 
+02 analysis 
+* analyse the requirement to refine the design 
+
+03 design 
+* create model that meets all the analysed requirements
+
+04 code and test 
+* test performed for the unit code is called unit testing 
+* this ensures that we meet all the required specifications 
+* then generate an acceptable application version  
+
+05 user and system testing
+* user tests verify the functionality from a users point of view 
+* after the test for performance : helps evaluate speed , scalability and stability
+* thy are integrated and tests and performed
+
+06 production 
+
+07 maintenance
+* app upgrade or adding the new features 

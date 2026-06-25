@@ -1,0 +1,26 @@
+rest api and http request : 
+* HTTPlib and urllib are python libraries whic are used to work with the HTTP protocol
+
+>> http protocol : it is a general protocol of tranferring information through web 
+* req is transferred via http message which has a json file 
+* server tries to find the resource default : index.html 
+* server will send the object to the client in an http response 
+
+url : uniform resource locator :
+>> scheme : the protocol eg : http://
+>> internet address/base url : used to find the location eg : www.ibm.com 
+>> route : loaction on the web server eg : /img/idsnlogo.png 
+
+>> http using the requests library in python :
+
+01 . request module in python :
+* a python library that allows us to send http/1.1 requests easily 
+* request : python library which allows us to send HTTP/1.1 requests easily 
+
+>> http with post request :
+* post data is used to send data to a server
+* send the request in a req body not the url 
+* parameters :
+01 . r.url -> returns the url 
+02 . r.request.body -> as the req was sent it will show none 
+03 . r.status_code -> info about transmission

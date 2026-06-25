@@ -1,0 +1,16 @@
+main features of flask :
+
+01. flask has built in web server that allows application to run in development mode
+02. has a debugger that helps debug application
+03. flask uses standard python logging for application logs , amd the same can be used to log custom messages about your appplications 
+04 has built in unit testing feature that allowa test driven approch for dev 
+eg pi test and coverage 
+05 developer can access the request and response objects to pull arguments and customize responses 
+
+additinal features 
+01 the framework supports static features like css file , js file nd images 
+02 provides dynamic teplates using Jinja templating framework this can display information that may change for each req and check if the user is logged in  
+03 provides dynamic urls that are extremly usefull in restful services
+* allows create different http methods 
+* also provides redirection to different paths 
+* wrte global application errors handlers which can be used to solve erros at the application level 

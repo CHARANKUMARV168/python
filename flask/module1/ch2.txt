@@ -1,0 +1,32 @@
+introduction web application and api 
+
+web app  : a program stored on a remote server and delivered over the internet 
+* user interacts with the app using a browser 
+* web services like e-commerce , webmail all r web apps 
+* components of web apps required to process a user query :
+01 web server : to manage user raised req 
+02 app server : execute the requests task 
+03 database : to store the information
+
+advantages of web apps :
+01 version uniformity
+02 hardware platform flexibility
+03 web browser flexibility
+04 no local installation 
+
+what is an api :
+01 software component that enables apps to comminicate 
+02 api create more flexibilty for programmers
+03 can request for data from other close apps 
+04 have standardized rules and functions 
+
+api architectures :
+01 rest 
+02 soap 
+
+advantages of api :
+01 increased connectivity 
+02 supports crud actions 
+03 supports http functions
+
+web app : form of api that communicate b/w the frontend and backend 

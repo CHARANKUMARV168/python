@@ -1,0 +1,46 @@
+python libraries and frameworks for application development :
+
+* request library simplifies the process of sending HTTP request 
+* beautuifulSoup makes scrappin easy from the webpages for iterating , seraching and madifiying the parse tree 
+* SQlAlchemy is a Sql toolkit and object relational mapping or orm tool, it is the system that gives application developers the full power and flexibility of SQL .
+* pytest is a application testing framework that allows users to create small and simple tests easily yet scales the support complex functional testing for applications and libraries
+
+framework :
+* predefined strutures for application development 
+* provides set of guidelines for application development
+eg : django , flask and web2py
+
+advantages of using framework :
+* eases the development process 
+* with prebuilt debugging tools web frameworks simplify the process of debugging web application
+* enables users to add more functionality with less code 
+* improves database management effeciency 
+* helps enforce security 
+* supports user session management
+
+popular extensions of flask :
+* flask SQlAlchemy : supports orm called SQlAlchemy to flask allowing developers to work with database objects in python 
+* flask mail set up and smtp mail server 
+* flask admin interfaces to flask application easily 
+* flask upload allow us to add customised file uploading to your application
+* flask cors handles cross origin resource sharing making cross origin js req possible 
+* flask migrate add database migrations to sql alchemy orm 
+* flask user add user authentication , autherization and other user management activities 
+* marshmallow adds extensive object serialization and deserilization support to your code
+* celery task queue that can be used for simple background tasks complex multistorage programs and schedules 
+
+installtionn proces :
+01 create a virtual environment 
+>> python3 -m venv venv.       // venv/bin module 
+>> source./venv/bin/activate
+02 pip install flask version 
+
+flask comes with some built in dependencies :
+01 werkzeug : implements  WSGI or web server gateway interface this is the std pythom interface b/w applications and server 
+02 Jinja : template lang that renders the page in your application
+03 markup safe : provides security features in templates to avaoid injection attacks 
+04 itsdangerous : signing library for session cookies it helps determine if the data is tampered or not 
+05 click : helps write command line interfaces for flask and allows custom management commands
+
+>> pip freeze // allows to see the default installed packages 
+ 
